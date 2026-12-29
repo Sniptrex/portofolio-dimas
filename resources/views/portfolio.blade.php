@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ $p['nama'] }} | Web Developer dan QA</title>
     <meta name="description" content="{{ $p['intro'] }}">
-    <link rel="preload" href="{{ asset('fonts/archivo.woff2') }}" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}">
-    <script src="{{ asset('js/portfolio.js') }}" defer></script>
+    <link rel="preload" href="/{{ 'fonts/archivo.woff2' }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/{{ 'css/portfolio.css' }}">
+    <script src="/{{ 'js/portfolio.js' }}" defer></script>
 </head>
 <body>
     <a class="skip" href="#proyek">Lompat ke proyek</a>
 
     <header class="top wrap">
-        <a class="brand" href="{{ route('home') }}">{{ $p['nama'] }}</a>
+        <a class="brand" href="/">{{ $p['nama'] }}</a>
         <nav aria-label="Utama">
             <a href="#proyek">Proyek</a>
             <a href="#pengalaman">Pengalaman</a>
@@ -29,7 +29,7 @@
                 <p class="lead">{{ $p['intro'] }}</p>
                 <p class="actions">
                     <a class="btn" href="#proyek">Lihat proyek</a>
-                    <a class="btn btn-line" href="{{ asset($p['cv']) }}" download>Unduh CV</a>
+                    <a class="btn btn-line" href="/{{ $p['cv'] }}" download>Unduh CV</a>
                 </p>
             </div>
 
@@ -37,7 +37,7 @@
             <aside class="tag" aria-label="Ringkasan profil">
                 <p class="tag-status">LULUS</p>
                 @if (file_exists(public_path($p['foto'])))
-                    <img class="tag-photo" src="{{ asset($p['foto']) }}" alt="Foto {{ $p['nama'] }}">
+                    <img class="tag-photo" src="/{{ $p['foto'] }}" alt="Foto {{ $p['nama'] }}">
                 @elseif (app()->isLocal())
                     <p class="missing tag-photo">Foto belum ada<br><code>public/{{ $p['foto'] }}</code></p>
                 @endif
@@ -83,7 +83,7 @@
                         @endif
                     </div>
                     @if (file_exists(public_path($item['gambar'])))
-                        <img class="shot" src="{{ asset($item['gambar']) }}" alt="Tampilan {{ $item['judul'] }}" loading="lazy">
+                        <img class="shot" src="/{{ $item['gambar'] }}" alt="Tampilan {{ $item['judul'] }}" loading="lazy">
                     @elseif (app()->isLocal())
                         <p class="missing shot">Screenshot belum ada<br><code>public/{{ $item['gambar'] }}</code></p>
                     @endif
