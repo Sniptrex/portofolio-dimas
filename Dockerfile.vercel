@@ -21,4 +21,5 @@ ENV PORT=80 \
     QUEUE_CONNECTION=sync \
     VIEW_COMPILED_PATH=/tmp
 
-CMD ["frankenphp", "run", "--config", "/app/Caddyfile", "--adapter", "caddyfile"]
+# Situs ini tanpa login dan formulir, jadi kunci baru dibuat setiap container menyala.
+CMD ["sh", "-c", "export APP_KEY=\"base64:$(head -c 32 /dev/urandom | base64)\" && exec frankenphp run --config /app/Caddyfile --adapter caddyfile"]
