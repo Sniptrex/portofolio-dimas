@@ -21,11 +21,11 @@ Semua teks ada di `config/portfolio.php`.
 ## File yang masih perlu ditambahkan (public/images)
 | Nama file | Isi |
 |---|---|
-| foto.jpg | Foto diri, tampak depan, rasio 4:3 |
-| proyek-ecounseling.png | Screenshot E-Counseling, rasio 16:10 |
-| proyek-sekawan.png | Screenshot Sekawan Outdoor, rasio 16:10 |
+| foto.jpg | Foto diri, tampak depan, wajah di tengah, rasio 1:1 |
 
-Kotak "belum ada" hanya muncul saat `APP_ENV=local`.
+Selama screenshot belum ada, halaman memakai ilustrasi dari `resources/views/ilustrasi`
+(diatur lewat `ilustrasi` di config). Gambar layar pertama diatur lewat `sorotan`, kartu kuliah lewat `pendidikan`. Foto tampil bulat di samping sapaan; selama belum ada, sapaan tampil tanpa foto.
+Gambar proyek di `public/images/ecounseling`, `sekawan`, `analisis`, dan `incident` digambar ulang dari screenshot asli agar tajam (ganti dengan screenshot asli bila ada); urutan dan keterangannya diatur lewat `galeri` di config.
 Jangan tampilkan data asli siswa di screenshot; pakai data contoh.
 
 Link demo dan repo: isi `demo` dan `repo` di `config/portfolio.php`.

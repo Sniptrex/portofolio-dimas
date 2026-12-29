@@ -6,13 +6,13 @@
 |--------------------------------------------------------------------------
 | Ubah teks di sini, tidak perlu menyentuh tampilan.
 | Gambar: taruh di public/images dengan nama yang tertulis di bawah.
-| "bidang": it-support, web, qa (dipakai tombol sorot di halaman).
 */
 
 return [
     'nama' => 'Dimas Nur Septiyanto',
+    'peran' => 'Web Developer & QA', // tampil kecil di samping nama di header
     'headline' => 'Membangun aplikasi web, lalu mengujinya sampai layak pakai.',
-    'intro' => 'Lulusan Teknik Informatika 2026 yang pernah bekerja sebagai Quality Control. Siap berkontribusi sebagai Web Developer, IT Quality Assurance, atau IT Support.',
+    'intro' => 'Lulusan Teknik Informatika 2026. Saya membangun E-Counseling sekolah dengan Laravel, lengkap dengan hak akses dan chat real-time, lalu mengujinya dengan Black-Box Testing. Pengalaman di Quality Control membiasakan saya teliti. Terbuka untuk posisi Web Developer, QA, atau IT Support.',
     'lokasi' => 'Kota Tangerang, Banten',
     'email' => 'dimasnurseptiyanto@gmail.com',
     'linkedin' => 'https://www.linkedin.com/in/dimas-nur-septiyanto-096870431',
@@ -21,11 +21,17 @@ return [
     'foto' => 'images/foto.jpg',
     'cv' => 'files/CV-Dimas-Nur-Septiyanto.pdf',
 
-    'label' => [
-        'Pendidikan' => 'S1 Teknik Informatika',
-        'Kampus' => 'Universitas Muhammadiyah Tangerang',
-        'IPK' => '3,75 / 4',
-        'Domisili' => 'Kota Tangerang',
+    'pendidikan' => [
+        'gelar' => 'S1 Teknik Informatika',
+        'kampus' => 'Universitas Muhammadiyah Tangerang',
+        'ipk' => '3,75',
+    ],
+
+    // Gambar di layar pertama. "hp" adalah potongan yang tetap terbaca di layar kecil.
+    'sorotan' => [
+        'gambar' => 'images/ecounseling/7-chat-siswa-sedang.webp',
+        'hp' => 'images/ecounseling/7-chat-siswa-hp.webp',
+        'keterangan' => 'Chat konseling di E-Counseling SMPN 31',
     ],
 
     'proyek' => [
@@ -42,9 +48,20 @@ return [
             ],
             'stack' => ['Laravel', 'PHP', 'MySQL', 'RBAC'],
             'gambar' => 'images/proyek-ecounseling.png',
+            'ilustrasi' => 'ecounseling', // dipakai selama gambar belum ada
+            // Beberapa gambar yang bisa digulir. Urutan di sini = urutan tampil.
+            'galeri' => [
+                'images/ecounseling/2-dashboard-siswa.webp' => 'Dashboard siswa',
+                'images/ecounseling/7-chat-siswa.webp' => 'Konseling chat (siswa)',
+                'images/ecounseling/3-dashboard-guru.webp' => 'Dashboard guru BK',
+                'images/ecounseling/8-chat-guru.webp' => 'Respon obrolan (guru BK)',
+                'images/ecounseling/4-jadwal.webp' => 'Jadwal pertemuan',
+                'images/ecounseling/5-dashboard-admin.webp' => 'Dashboard admin',
+                'images/ecounseling/6-data-user.webp' => 'Data user',
+                'images/ecounseling/1-masuk.webp' => 'Halaman masuk',
+            ],
             'demo' => null,
             'repo' => null,
-            'bidang' => ['web', 'qa'],
         ],
         [
             'judul' => 'Sekawan Outdoor Tangerang',
@@ -59,40 +76,99 @@ return [
             ],
             'stack' => ['React.js', 'Express.js', 'Figma', 'UML'],
             'gambar' => 'images/proyek-sekawan.png',
+            'ilustrasi' => 'sekawan',
+            'galeri' => [
+                'images/sekawan/2-dashboard-admin.webp' => 'Dashboard admin',
+                'images/sekawan/3-kelola-alat.webp' => 'Kelola data alat',
+                'images/sekawan/4-dashboard-pelanggan.webp' => 'Dashboard pelanggan',
+                'images/sekawan/5-ketersediaan-alat.webp' => 'Ketersediaan alat',
+                'images/sekawan/6-keranjang.webp' => 'Keranjang dan pesanan',
+                'images/sekawan/1-masuk.webp' => 'Halaman masuk',
+            ],
             'demo' => null,
             'repo' => null,
-            'bidang' => ['web'],
+        ],
+        [
+            'judul' => 'Ekstrakurikuler SMPN 31 Kota Tangerang',
+            'peran' => 'Magang (kuliah praktek) di SMPN 31 Kota Tangerang',
+            'waktu' => 'Maret – Juli 2025',
+            'ringkas' => 'Menganalisis proses As-Is dan To-Be untuk pendaftaran ekstrakurikuler dan rekap nilai, lalu menuangkannya menjadi rancangan sistem.',
+            'poin' => [
+                'Analisis proses As-Is dan To-Be',
+                'Penyusunan SRS',
+                'Pemodelan UML dan ERD',
+                'Desain UI/UX',
+            ],
+            'stack' => ['SRS', 'UML', 'ERD', 'UI/UX'],
+            'gambar' => 'images/proyek-analisis.png',
+            'ilustrasi' => 'analisis',
+            'galeri' => [
+                'images/analisis/1-use-case.webp' => 'Use case diagram',
+                'images/analisis/2-class-diagram.webp' => 'Class diagram',
+                'images/analisis/3-activity-pendaftaran.webp' => 'Activity diagram: pendaftaran',
+                'images/analisis/4-activity-kehadiran.webp' => 'Activity diagram: kehadiran',
+                'images/analisis/5-sequence-pendaftaran.webp' => 'Sequence diagram: pendaftaran',
+                'images/analisis/6-sequence-kehadiran.webp' => 'Sequence diagram: kehadiran',
+                'images/analisis/7-wireframe-login.webp' => 'Wireframe: login',
+                'images/analisis/8-wireframe-pendaftaran.webp' => 'Wireframe: daftar ekstrakurikuler',
+                'images/analisis/9-wireframe-kehadiran.webp' => 'Wireframe: isi kehadiran',
+                'images/analisis/10-wireframe-dashboard.webp' => 'Wireframe: dashboard admin',
+            ],
+            'demo' => null,
+            'repo' => null,
+        ],
+        [
+            'judul' => 'Incident Reporting System, PT Mitracomm Ekasarana',
+            'peran' => 'System Analyst & UI Designer (kolaborasi)',
+            'waktu' => null, // isi bila ingin ditampilkan, misalnya 'Maret – Juni 2026'
+            'ringkas' => 'Sistem berbasis web untuk melaporkan dan memantau penanganan insiden TI.',
+            'poin' => [
+                'Memodelkan alur sistem dengan use case, activity, dan sequence diagram',
+                'Merancang struktur data dengan ERD dan class diagram',
+                'Memetakan kebutuhan Admin, SPV, IT Support, dan Manager IT',
+                'Merancang tampilan antarmuka',
+            ],
+            'stack' => ['System Analysis', 'UML', 'ERD', 'UI Design'],
+            'gambar' => 'images/proyek-incident.png',
+            'galeri' => [
+                'images/incident/1-use-case.webp' => 'Use case diagram',
+                'images/incident/2-erd.webp' => 'ERD',
+                'images/incident/3-class-diagram.webp' => 'Class diagram',
+                'images/incident/4-activity-buat-laporan.webp' => 'Activity diagram: buat laporan',
+                'images/incident/5-activity-selesaikan.webp' => 'Activity diagram: selesaikan penanganan',
+                'images/incident/6-sequence-buat-laporan.webp' => 'Sequence diagram: buat laporan',
+                'images/incident/7-sequence-selesaikan.webp' => 'Sequence diagram: selesaikan penanganan',
+            ],
+            'demo' => null,
+            'repo' => null,
         ],
     ],
 
     'pengalaman' => [
         [
-            'posisi' => 'Laravel Developer, magang',
-            'tempat' => 'SMPN 31 Kota Tangerang',
-            'waktu' => 'Mar – Jul 2026',
-            'isi' => 'Membangun sistem e-counseling dari analisis sampai pengujian.',
-            'bidang' => ['web', 'qa'],
+            'posisi' => 'Staff Quality Control',
+            'tempat' => 'PT Satya Pranata Jaya',
+            'waktu' => 'Jul 2021 – Mar 2022',
+            'isi' => 'Menguji bahan baku sampai produk jadi sesuai standar BPOM, Halal, dan CPKB, membuat laporan harian, serta mencatat ketidaksesuaian dan usulan perbaikannya.',
         ],
         [
             'posisi' => 'Anggota Humas, Kuliah Kerja Nyata',
             'tempat' => 'Tangerang',
             'waktu' => 'Jul – Agu 2025',
             'isi' => 'Menjadi penghubung tim dengan perangkat desa dan warga, membantu UMKM mengurus NIB dan QRIS, serta membuat publikasi program.',
-            'bidang' => ['it-support'],
+        ],
+    ],
+
+    'sertifikat' => [
+        [
+            'judul' => 'Microservices & Artificial Intelligence (AI), Unified Modeling Language (UML)',
+            'acara' => 'Peserta kuliah umum & workshop, Teknik Informatika UMT',
+            'waktu' => '13 September 2025',
         ],
         [
-            'posisi' => 'System Analyst and Design, magang',
-            'tempat' => 'SMPN 31 Kota Tangerang',
-            'waktu' => 'Mar – Jul 2025',
-            'isi' => 'Menganalisis proses As-Is dan To-Be untuk pendaftaran ekstrakurikuler dan rekap nilai, lalu menyusun SRS, UML, ERD, dan desain UI/UX.',
-            'bidang' => ['web', 'qa', 'it-support'],
-        ],
-        [
-            'posisi' => 'Staff Quality Control',
-            'tempat' => 'PT Satya Pranata Jaya',
-            'waktu' => 'Jul 2021 – Mar 2022',
-            'isi' => 'Menguji bahan baku sampai produk jadi sesuai standar BPOM, Halal, dan CPKB, membuat laporan harian, serta mencatat ketidaksesuaian dan usulan perbaikannya.',
-            'bidang' => ['qa'],
+            'judul' => 'Metodologi Penelitian, Cyber Security, dan Generative AI',
+            'acara' => 'Peserta kuliah umum & seminar, Teknik Informatika UMT',
+            'waktu' => '15 Februari 2025',
         ],
     ],
 
