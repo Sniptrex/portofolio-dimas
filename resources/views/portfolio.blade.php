@@ -47,8 +47,8 @@
                 <figure class="peek">
                     <a href="#proyek">
                         <picture>
-                            <source media="(max-width: 45rem) and (orientation: portrait)" srcset="/{{ $p['sorotan']['hp'] }}" {!! @getimagesize(public_path($p['sorotan']['hp']))[3] !!}>
-                            <img src="/{{ $p['sorotan']['gambar'] }}" alt="{{ $p['sorotan']['keterangan'] }}" {!! @getimagesize(public_path($p['sorotan']['gambar']))[3] !!}>
+                            <source media="(max-width: 45rem) and (orientation: portrait)" srcset="/{{ $p['sorotan']['hp'] }}?v={{ @filemtime(public_path($p['sorotan']['hp'])) }}" {!! @getimagesize(public_path($p['sorotan']['hp']))[3] !!}>
+                            <img src="/{{ $p['sorotan']['gambar'] }}?v={{ @filemtime(public_path($p['sorotan']['gambar'])) }}" alt="{{ $p['sorotan']['keterangan'] }}" {!! @getimagesize(public_path($p['sorotan']['gambar']))[3] !!}>
                         </picture>
                     </a>
                     <figcaption>{{ $p['sorotan']['keterangan'] }}</figcaption>
