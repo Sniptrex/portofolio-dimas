@@ -25,7 +25,7 @@ Semua teks ada di `config/portfolio.php`.
 
 Selama screenshot belum ada, halaman memakai ilustrasi dari `resources/views/ilustrasi`
 (diatur lewat `ilustrasi` di config). Gambar layar pertama diatur lewat `sorotan`, kartu kuliah lewat `pendidikan`. Foto tampil bulat di samping sapaan; selama belum ada, sapaan tampil tanpa foto.
-Gambar proyek di `public/images/ecounseling`, `sekawan`, `analisis`, dan `incident` digambar ulang dari screenshot asli agar tajam (ganti dengan screenshot asli bila ada); urutan dan keterangannya diatur lewat `galeri` di config.
+Gambar di `public/images/ecounseling` dan `sekawan` adalah screenshot dari website-nya (akun demo); `analisis` dan `incident` digambar ulang dari screenshot asli agar tajam; urutan dan keterangannya diatur lewat `galeri` di config.
 Jangan tampilkan data asli siswa di screenshot; pakai data contoh.
 
 Link demo dan repo: isi `demo` dan `repo` di `config/portfolio.php`.

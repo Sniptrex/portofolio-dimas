@@ -29,9 +29,9 @@ return [
 
     // Gambar di layar pertama. "hp" adalah potongan yang tetap terbaca di layar kecil.
     'sorotan' => [
-        'gambar' => 'images/ecounseling/7-chat-siswa-sedang.webp',
-        'hp' => 'images/ecounseling/7-chat-siswa-hp.webp',
-        'keterangan' => 'Chat konseling di E-Counseling SMPN 31',
+        'gambar' => 'images/ecounseling/2-dashboard-siswa-sedang.webp',
+        'hp' => 'images/ecounseling/2-dashboard-siswa-hp.webp',
+        'keterangan' => 'Dashboard siswa di E-Counseling SMPN 31',
     ],
 
     'proyek' => [
@@ -80,12 +80,16 @@ return [
             'galeri' => [
                 'images/sekawan/2-dashboard-admin.webp' => 'Dashboard admin',
                 'images/sekawan/3-kelola-alat.webp' => 'Kelola data alat',
+                'images/sekawan/7-transaksi-sewa.webp' => 'Transaksi sewa',
+                'images/sekawan/8-pembayaran.webp' => 'Cek pembayaran',
+                'images/sekawan/9-pengembalian.webp' => 'Pengembalian alat',
+                'images/sekawan/10-laporan.webp' => 'Laporan penyewaan',
                 'images/sekawan/4-dashboard-pelanggan.webp' => 'Dashboard pelanggan',
                 'images/sekawan/5-ketersediaan-alat.webp' => 'Ketersediaan alat',
-                'images/sekawan/6-keranjang.webp' => 'Keranjang dan pesanan',
+                'images/sekawan/6-riwayat-pesanan.webp' => 'Riwayat pesanan',
                 'images/sekawan/1-masuk.webp' => 'Halaman masuk',
             ],
-            'demo' => null,
+            'demo' => 'https://sekawan-outdoor.vercel.app/',
             'repo' => null,
         ],
         [
