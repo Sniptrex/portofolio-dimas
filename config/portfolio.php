@@ -139,7 +139,7 @@ return [
                 'images/incident/6-sequence-buat-laporan.webp' => 'Sequence diagram: buat laporan',
                 'images/incident/7-sequence-selesaikan.webp' => 'Sequence diagram: selesaikan penanganan',
             ],
-            'demo' => null,
+            'demo' => 'https://incident-reporting-system.xo.je',
             'repo' => null,
         ],
     ],

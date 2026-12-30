@@ -76,7 +76,7 @@
                         </ul>
                         @if ($item['demo'] || $item['repo'])
                             <p class="actions">
-                                @if ($item['demo']) <a href="{{ $item['demo'] }}">Buka demo</a> @endif
+                                @if ($item['demo']) <a href="{{ $item['demo'] }}" target="_blank" rel="noopener">Lihat website</a> @endif
                                 @if ($item['repo']) <a href="{{ $item['repo'] }}">Lihat kode</a> @endif
                             </p>
                         @endif
