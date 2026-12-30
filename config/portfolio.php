@@ -60,7 +60,7 @@ return [
                 'images/ecounseling/6-data-user.webp' => 'Data user',
                 'images/ecounseling/1-masuk.webp' => 'Halaman masuk',
             ],
-            'demo' => null,
+            'demo' => 'https://e-counseling-lilac.vercel.app/',
             'repo' => null,
         ],
         [
