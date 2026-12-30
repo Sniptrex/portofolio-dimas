@@ -29,9 +29,9 @@ return [
 
     // Gambar di layar pertama. "hp" adalah potongan yang tetap terbaca di layar kecil.
     'sorotan' => [
-        'gambar' => 'images/ecounseling/2-dashboard-siswa-sedang.webp',
-        'hp' => 'images/ecounseling/2-dashboard-siswa-hp.webp',
-        'keterangan' => 'Dashboard siswa di E-Counseling SMPN 31',
+        'gambar' => 'images/ecounseling/9-booking-siswa-sedang.webp',
+        'hp' => 'images/ecounseling/9-booking-siswa-hp.webp',
+        'keterangan' => 'Booking konseling di E-Counseling SMPN 31',
     ],
 
     'proyek' => [
