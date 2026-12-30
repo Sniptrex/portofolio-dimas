@@ -64,3 +64,14 @@ document.addEventListener('keydown', (event) => {
 document.addEventListener('click', (event) => {
     if (!event.target.closest('.top')) setMenu(false);
 });
+
+// Hapus tautan demo yang websitenya sudah mati. Bila pengecekannya sendiri gagal, tautan dibiarkan.
+document.querySelectorAll('a[data-cek]').forEach(async (link) => {
+    try {
+        const response = await fetch(link.dataset.cek);
+        if (!response.ok || (await response.json()).hidup !== false) return;
+        const actions = link.parentElement;
+        link.remove();
+        if (!actions.children.length) actions.remove();
+    } catch {}
+});

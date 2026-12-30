@@ -144,6 +144,8 @@ return [
                 'images/incident/7-sequence-selesaikan.webp' => 'Sequence diagram: selesaikan penanganan',
             ],
             'demo' => 'https://incident-reporting-system.xo.je',
+            // Teks yang pasti ada di website itu. Bila tidak ditemukan lagi, tautannya hilang otomatis.
+            'cek' => 'Incident Reporting System',
             'repo' => null,
         ],
     ],

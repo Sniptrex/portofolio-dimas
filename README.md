@@ -28,7 +28,7 @@ Selama screenshot belum ada, halaman memakai ilustrasi dari `resources/views/ilu
 Gambar di `public/images/ecounseling` dan `sekawan` adalah screenshot dari website-nya (akun demo); `analisis` dan `incident` digambar ulang dari screenshot asli agar tajam; urutan dan keterangannya diatur lewat `galeri` di config.
 Jangan tampilkan data asli siswa di screenshot; pakai data contoh.
 
-Link demo dan repo: isi `demo` dan `repo` di `config/portfolio.php`.
+Link demo dan repo: isi `demo` dan `repo` di `config/portfolio.php`. Tambahkan `cek` (teks yang pasti ada di website itu) agar link demo hilang otomatis saat websitenya mati, dan muncul lagi saat hidup.
 
 ## Privasi
 - PDF di `public/files` memuat nomor HP dan bisa diunduh siapa saja. Ganti dengan versi tanpa nomor bila perlu.
